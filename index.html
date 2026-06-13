@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regulatory Compliance - Nectar & Harvest</title>
+    <meta name="description" content="Official FSSAI License and Manufacturing Address details for Nectar & Harvest.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background glow elements -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <main class="compliance-wrapper">
+        <div class="card compliance-card">
+            <!-- Header -->
+            <div class="card-header">
+                <div class="header-main">
+                    <span class="shield-icon">🛡️</span>
+                    <h1 class="card-title">Manufacturing Details</h1>
+                </div>
+                <span class="verified-pill">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Verified
+                </span>
+            </div>
+
+            <!-- FSSAI Badge & Details -->
+            <div class="section-container">
+                <div class="section-title-wrapper">
+                    <span class="badge badge-green">FSSAI Status</span>
+                    <span class="status-indicator active">● Active License</span>
+                </div>
+
+                <div class="fssai-box">
+                    <div class="fssai-brand">
+                        <img src="fssai_logo.png" alt="FSSAI Logo" class="fssai-img">
+                    </div>
+                    <div class="fssai-number-wrapper">
+                        <span class="lbl">License Number</span>
+                        <span class="val" id="fssai-number">11322009000772</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Address Section -->
+            <div class="section-container">
+                <div class="address-grid single-address">
+                    <div class="address-block">
+                        <div class="block-title">
+                            <svg class="block-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            Manufacturing Address
+                        </div>
+                        <address class="block-content" id="mfg-address">
+                            <strong>Kanchana Foods Private Limited</strong><br>
+                            3/489, Ponnaramballam, Vadavannur,<br>
+                            Palakkad.
+                        </address>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Actions -->
+            <div class="card-footer">
+                <button class="btn btn-primary btn-full" id="print-btn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Print Manufacturing Details
+                </button>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy;
+        </div>
+    </main>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="notification-toast">
+        <span class="toast-message">Action successful!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
